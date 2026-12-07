@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Astra Agents</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0b0b;color:#f5f0e1;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:48px 20px}
+h1{font-size:32px}.gold{color:#d4af37}
+a{color:#d4af37}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Privacy Policy — <span class="gold">Astra Agents</span></h1>
+<p><b>Last updated: 7 December 2026.</b></p>
+<p>Astra Agents ("Astra", "we", "us") is a Windows desktop application that helps a business plan, approve and publish social media posts. This policy explains what data Astra accesses, where it is stored, and how you can delete it.</p>
+
+<h2>1. How Astra works — no cloud server</h2>
+<p>Astra runs on your own Windows PC. There is no Astra cloud server that stores your posts, accounts or tokens. All application data lives in a local folder on that PC (<code>data/</code> next to the app), and is deleted when you delete that folder or uninstall the app.</p>
+
+<h2>2. What we access, and why</h2>
+<p>When you connect an account with one tap, you log in on the platform's own page and choose what to allow. Astra only requests the permissions it needs to do the job you asked for:</p>
+<ul>
+<li><b>Facebook Page:</b> <code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code> — list your Pages, read engagement, and publish only posts you approved.</li>
+<li><b>Instagram (via your Facebook Page):</b> <code>instagram_basic</code>, <code>instagram_content_publish</code> — read your Instagram Business account and publish only posts you approved.</li>
+<li><b>YouTube:</b> <code>youtube.upload</code> and <code>youtube.readonly</code> — upload only videos you approved, and read your channel name.</li>
+</ul>
+<p>Astra never asks for your password. Login happens only on the platform's own page. Astra never posts without your approval.</p>
+
+<h2>3. What is stored, and where</h2>
+<p>On your own PC only: your workspace and brand details, your draft and scheduled posts, your connected Page/channel name and ID, and your access tokens. Tokens are encrypted at rest on that PC (Fernet encryption) and are never stored in the app's code, never logged in full, and never sent anywhere except to the platform's own API to publish a post you approved.</p>
+<p>This public website (hosted on Vercel) does not collect, store or sell any personal data. It serves only these public pages and the OAuth callback relay described in section 5. It sets no tracking cookies and runs no analytics.</p>
+
+<h2>4. What we do NOT do</h2>
+<p>We do not sell, rent or share your personal data or your social account data with any third party for advertising. We do not use your data to train models. We do not contact your followers. We do not post anything you have not approved.</p>
+
+<h2>5. OAuth callback relay</h2>
+<p>Because Astra runs on your PC at <code>http://127.0.0.1:8791</code>, Meta and Google cannot redirect your browser directly to it over HTTPS. This website provides a relay at <code>/api/oauth/{platform}/callback</code>: when a platform redirects your browser here with an authorisation code, this page immediately redirects your browser back to Astra on your own PC, with the same code and state. The code is not stored, logged or sent anywhere else by this website. If Astra is not running on your PC, the relay shows a plain message telling you to start it.</p>
+
+<h2>6. Data deletion</h2>
+<p>See our <a href="/data-deletion.html">Data Deletion page</a>. In short: disconnect the account in Astra (Accounts → Disconnect), or delete the workspace / uninstall Astra and delete its <code>data/</code> folder — that deletes your posts, tokens and account data from your PC. To ask us to delete anything held by the platform on your behalf, contact us at the email below and we will tell you the exact steps.</p>
+
+<h2>7. Children</h2>
+<p>Astra is intended for businesses and creators. It is not directed at children under 13.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes, the "Last updated" date above will change, and the new policy will be posted on this page.</p>
+
+<h2>9. Contact</h2>
+<p>Data controller: Astra Agents, operated by Shivanshu (Jordan).<br>
+Contact email: <b>alfabeeta8510@gmail.com</b><br>
+If you fill this in, use an email you actually monitor — Meta and Google reviewers may use it.</p>
+
+<p><a href="/">← Back to Astra Agents</a></p>
+</div></body>
+</html>
